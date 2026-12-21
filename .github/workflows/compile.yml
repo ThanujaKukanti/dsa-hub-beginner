@@ -1,0 +1,30 @@
+name: Compile check
+
+# Runs on every push: makes sure every .java file still compiles.
+# It does NOT run the tests, so unsolved problems don't turn your repo red.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Compile every problem
+        run: |
+          status=0
+          while IFS= read -r f; do
+            out="/tmp/classes/$(basename "$f" .java)"
+            mkdir -p "$out"
+            if ! javac -nowarn -d "$out" "$f"; then
+              echo "::error file=$f::does not compile"
+              status=1
+            fi
+          done < <(find topics -name "*.java" | sort)
+          exit $status
