@@ -14,7 +14,23 @@ public class ValidAnagram {
 
     public boolean isAnagram(String s, String t) {
         // TODO: write your solution here
-        return false;
+        if(s.length() != t.length()){
+            return false;
+        }
+        int[] sInArr = new int[26];
+        for(char curChar : s.toCharArray()){
+            int index = curChar - 'a';
+            sInArr[index] = sInArr[index] + 1;
+        }
+        for(char curChar : t.toCharArray()){
+            int index = curChar - 'a';
+            if(sInArr[index] > 0){
+                sInArr[index] = sInArr[index] - 1;
+            } else {
+                return false;
+            }
+        }
+        return true;
     }
 
     // ======================= TESTS - run this file to judge your code =======================

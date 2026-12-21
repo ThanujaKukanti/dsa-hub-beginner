@@ -14,7 +14,13 @@ public class LengthOfLastWord {
 
     public int lengthOfLastWord(String s) {
         // TODO: write your solution here
-        return 0;
+        s = s.trim();
+        int count = 0, len = s.length()-1;
+        while(len >= 0 && s.charAt(len) != ' '){
+            count++;
+            len--;
+        }
+        return count;
     }
 
     // ======================= TESTS - run this file to judge your code =======================
