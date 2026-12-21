@@ -14,13 +14,7 @@ public class ConcatenationOfArray {
 
     public int[] getConcatenation(int[] nums) {
         // TODO: write your solution here
-        int len = nums.length;
-        int[] ans = new int[len * 2];
-        for(int i = 0; i< len; i++){
-            ans[i] = nums[i];
-            ans[i+len] = nums[i];
-        }
-        return ans;
+        return new int[0];
     }
 
     // ======================= TESTS - run this file to judge your code =======================

@@ -13,26 +13,26 @@ Target pace: 4–6 problems a day, plus reading concept.md and patterns.md for e
 
 | Done | # | Problem | LeetCode | Solved on | Revise on | Notes |
 |------|---|---------|----------|-----------|-----------|-------|
-| ✅ | 1 | [Fizz Buzz](topics/00-foundations/01-fizz-buzz/README.md) | [#412](https://leetcode.com/problems/fizz-buzz/) | | | |
-| ✅ | 2 | [Number of Steps to Reduce a Number to Zero](topics/00-foundations/02-number-of-steps-to-reduce-a-number-to-zero/README.md) | [#1342](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | | | |
-| ✅ | 3 | [Richest Customer Wealth](topics/00-foundations/03-richest-customer-wealth/README.md) | [#1672](https://leetcode.com/problems/richest-customer-wealth/) | | | |
+| ⬜ | 1 | [Fizz Buzz](topics/00-foundations/01-fizz-buzz/README.md) | [#412](https://leetcode.com/problems/fizz-buzz/) | | | |
+| ⬜ | 2 | [Number of Steps to Reduce a Number to Zero](topics/00-foundations/02-number-of-steps-to-reduce-a-number-to-zero/README.md) | [#1342](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | | | |
+| ⬜ | 3 | [Richest Customer Wealth](topics/00-foundations/03-richest-customer-wealth/README.md) | [#1672](https://leetcode.com/problems/richest-customer-wealth/) | | | |
 
 ### Arrays & Hashing
 
 | Done | # | Problem | LeetCode | Solved on | Revise on | Notes |
 |------|---|---------|----------|-----------|-----------|-------|
-| ✅  | 1 | [Concatenation of Array](topics/01-arrays-and-hashing/01-concatenation-of-array/README.md) | [#1929](https://leetcode.com/problems/concatenation-of-array/) | | | |
-| ✅ | 2 | [Replace Elements with Greatest Element on Right Side](topics/01-arrays-and-hashing/02-replace-elements-with-greatest-element-on-right-side/README.md) | [#1299](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | | | |
-| ✅  | 3 | [Contains Duplicate](topics/01-arrays-and-hashing/03-contains-duplicate/README.md) | [#217](https://leetcode.com/problems/contains-duplicate/) | | | |
-| ✅  | 4 | [Valid Anagram](topics/01-arrays-and-hashing/04-valid-anagram/README.md) | [#242](https://leetcode.com/problems/valid-anagram/) | | | |
-| ✅  | 5 | [Two Sum](topics/01-arrays-and-hashing/05-two-sum/README.md) | [#1](https://leetcode.com/problems/two-sum/) | | | |
-| ✅ | 6 | [Majority Element](topics/01-arrays-and-hashing/06-majority-element/README.md) | [#169](https://leetcode.com/problems/majority-element/) | | | |
+| ⬜ | 1 | [Concatenation of Array](topics/01-arrays-and-hashing/01-concatenation-of-array/README.md) | [#1929](https://leetcode.com/problems/concatenation-of-array/) | | | |
+| ⬜ | 2 | [Replace Elements with Greatest Element on Right Side](topics/01-arrays-and-hashing/02-replace-elements-with-greatest-element-on-right-side/README.md) | [#1299](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | | | |
+| ⬜ | 3 | [Contains Duplicate](topics/01-arrays-and-hashing/03-contains-duplicate/README.md) | [#217](https://leetcode.com/problems/contains-duplicate/) | | | |
+| ⬜ | 4 | [Valid Anagram](topics/01-arrays-and-hashing/04-valid-anagram/README.md) | [#242](https://leetcode.com/problems/valid-anagram/) | | | |
+| ⬜ | 5 | [Two Sum](topics/01-arrays-and-hashing/05-two-sum/README.md) | [#1](https://leetcode.com/problems/two-sum/) | | | |
+| ⬜ | 6 | [Majority Element](topics/01-arrays-and-hashing/06-majority-element/README.md) | [#169](https://leetcode.com/problems/majority-element/) | | | |
 
 ### Strings
 
 | Done | # | Problem | LeetCode | Solved on | Revise on | Notes |
 |------|---|---------|----------|-----------|-----------|-------|
-| ✅ | 1 | [Length of Last Word](topics/02-strings/01-length-of-last-word/README.md) | [#58](https://leetcode.com/problems/length-of-last-word/) | | | |
+| ⬜ | 1 | [Length of Last Word](topics/02-strings/01-length-of-last-word/README.md) | [#58](https://leetcode.com/problems/length-of-last-word/) | | | |
 | ⬜ | 2 | [First Unique Character in a String](topics/02-strings/02-first-unique-character-in-a-string/README.md) | [#387](https://leetcode.com/problems/first-unique-character-in-a-string/) | | | |
 | ⬜ | 3 | [Ransom Note](topics/02-strings/03-ransom-note/README.md) | [#383](https://leetcode.com/problems/ransom-note/) | | | |
 | ⬜ | 4 | [Isomorphic Strings](topics/02-strings/04-isomorphic-strings/README.md) | [#205](https://leetcode.com/problems/isomorphic-strings/) | | | |

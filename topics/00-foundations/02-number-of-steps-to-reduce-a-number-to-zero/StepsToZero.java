@@ -14,16 +14,7 @@ public class StepsToZero {
 
     public int numberOfSteps(int num) {
         // TODO: write your solution here
-        int i = 0;
-        while(num > 0){
-            if(num % 2 != 0){
-                num--;
-            } else {
-                num = num / 2;
-            }
-            i++;
-        }
-        return i;
+        return 0;
     }
 
     // ======================= TESTS - run this file to judge your code =======================

@@ -14,17 +14,7 @@ public class RichestCustomerWealth {
 
     public int maximumWealth(int[][] accounts) {
         // TODO: write your solution here
-        int max = 0;
-        for(int i = 0; i<accounts.length; i++){
-            int cur = 0;
-            for(int j = 0; j<accounts[i].length; j++){
-                cur += accounts[i][j];
-            }
-            if(cur > max){
-                max = cur;
-            }
-        }
-        return max;
+        return 0;
     }
 
     // ======================= TESTS - run this file to judge your code =======================

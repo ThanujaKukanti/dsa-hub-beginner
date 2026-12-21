@@ -14,19 +14,7 @@ public class FizzBuzz {
 
     public List<String> fizzBuzz(int n) {
         // TODO: write your solution here
-        List<String> result = new ArrayList<>();
-        for(int i = 1; i <= n; i++){
-            if(i % 3 == 0 && i % 5 == 0){
-                result.add("FizzBuzz");
-            }else if(i % 3 == 0){
-                result.add("Fizz");
-            } else if(i % 5 == 0){
-                result.add("Buzz");
-            } else {
-                result.add(i+"");
-            }
-        }
-        return result;
+        return new ArrayList<>();
     }
 
     // ======================= TESTS - run this file to judge your code =======================

@@ -14,15 +14,7 @@ public class MajorityElement {
 
     public int majorityElement(int[] nums) {
         // TODO: write your solution here
-        int candidate = 0, count = 0;
-        for (int x : nums) {
-            if (count == 0) candidate = x;
-            count += (x == candidate) ? 1 : -1;
-            if(count > nums.length / 2){
-                return candidate;
-            }
-        }
-        return candidate;
+        return 0;
     }
 
     // ======================= TESTS - run this file to judge your code =======================
