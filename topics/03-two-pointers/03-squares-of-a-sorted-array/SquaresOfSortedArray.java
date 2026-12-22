@@ -14,6 +14,11 @@ public class SquaresOfSortedArray {
 
     public int[] sortedSquares(int[] nums) {
         // TODO: write your solution here
+        int[] ans = new int[nums.length];
+        for(int i = 0; i< nums.length; i++){
+            nums[i] = nums[i] < 0 ? nums[i] * -1 : nums[i];
+        }
+
         return new int[0];
     }
 

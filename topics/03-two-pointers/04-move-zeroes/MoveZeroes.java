@@ -15,6 +15,18 @@ public class MoveZeroes {
     public void moveZeroes(int[] nums) {
         // TODO: write your solution here
         // modify nums in place
+        int zeroCount = 0, n = nums.length;
+        for(int i = 0; i<nums.length; i++){
+            if(nums[i] == 0){
+                zeroCount++;
+            } else if(zeroCount > 0){
+                nums[i - zeroCount] = nums[i];
+            }
+        }
+        while(zeroCount > 0){
+            nums[n - zeroCount] = 0;
+            zeroCount--;
+        }
     }
 
     // ======================= TESTS - run this file to judge your code =======================

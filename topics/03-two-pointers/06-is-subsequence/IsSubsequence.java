@@ -14,7 +14,18 @@ public class IsSubsequence {
 
     public boolean isSubsequence(String s, String t) {
         // TODO: write your solution here
-        return false;
+        int left = 0,  right = 0, leftMax = s.length(), rightMax = t.length();
+        while (left < leftMax && right < rightMax){
+            char leftChar = s.charAt(left);
+            char rightChar = t.charAt(right);
+            if(leftChar == rightChar){
+                left++;
+                right++;
+            } else {
+                right++;
+            }
+        }
+        return left == leftMax;
     }
 
     // ======================= TESTS - run this file to judge your code =======================
